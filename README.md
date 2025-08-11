@@ -27,9 +27,6 @@ Bank-Account-Simulation/
 
 ---
 
-
----
-
 ## 🚀 Features
 - **Account Creation** with account number, name, and initial balance
 - **Deposit Money** with validation
@@ -59,15 +56,15 @@ Bank-Account-Simulation/
    git clone https://github.com/ShraddhaVerma5/Task-5-Bank-Account-Simulation.git
    cd Task-5-Bank-Account-Simulation
 
-   ---
+ ---
 
-  ## Compile the program
-   javac BankSimulation.java
+## Compile the program
+javac BankSimulation.java
 
-   ---
+---
 
-   ## Run the program
-   java BankSimulation
+## Run the program
+java BankSimulation
 
 ---
 
